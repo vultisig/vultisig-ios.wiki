@@ -22,9 +22,17 @@ Please run through this checklist every time when we are releasing new build.
 ***
 
 ## Sending
-
+- UTXO chain (LTC/DOGE)
+> - [ ] Send out some LTC/DOGE , make sure fee is correct , and transaction get send and broadcast
+- EVM (ETH)
+> - [ ] Send out some ETH , make sure fee is correct , and transaction signed and broadcasted
+> - [ ] Send out some USDC, make sure fee is correct , and transaction signed and broadcasted
+- Cosmos(THORChain)
 ***
-
+> - [ ] Send out some RUNE , make sure fee is correct , and transaction signed and broadcasted
 ## Swap
- 
+> - [ ] Swap some RUNE to DOGE/LTC , make sure fee is correct , transaction signed and broadcasted
+> - [ ] Swap some token to RUNE , make sure fee is correct, transaction is signed and broadcasted
+> - [ ] Swap some ERC20 to RUNE , make sure quote is correct, transaction is signed and broadcasted
+> - [ ] Swap between ERC20(USDC <-> USDT), make sure quote is correct , and transaction signed and broadcasted
 ***
