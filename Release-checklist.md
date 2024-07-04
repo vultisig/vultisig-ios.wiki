@@ -1,40 +1,39 @@
 Please run through this checklist every time when we are releasing new build.
 ## Vault management
-
+### Create vault
 - [ ] Create a 2/2 vault
-> - [ ] Vault created
-> - [ ] App go to vault detail screen , and correctly open newly created vault
-> - [ ] Default chain has been added correct  (BTC,ETH,BSC,THORChain,Solana)
-> - [ ] Add one UTXO chain , make sure address show up correctly
-> - [ ] Add one EVM chain , make sure chain added and address show up correctly
-> - [ ] Add one Cosmos chain, make sure chain added and address show up correctly
-> - [ ] Select ETH and add USDT , USDC token , make sure token get added to chain
-- [ ] Vault settings
-> - [ ] Click Vault setting, make sure Vault setting screen open correct
-> - [ ] Click Vault Detail , make sure Vault detail show up correctly
-> - [ ] Click Backup , provide a password, make sure we can backup vault
-> - [ ] Click Backup , Skip password, make sure the backup file is created 
-> - [ ] Click Rename , make sure vault name can be renamed
-> - [ ] Click Reshare , make sure you can grow 2/2 vault into a 2/3 vault
-> - [ ] Click delete, make sure you can delete vault
+- [ ] App go to vault detail screen , and correctly open newly created vault
+- [ ] Default chain has been added correct  (BTC,ETH,BSC,THORChain,Solana)
+- [ ] Add one UTXO chain , make sure address show up correctly
+- [ ] Add one EVM chain , make sure chain added and address show up correctly
+- [ ] Add one Cosmos chain, make sure chain added and address show up correctly
+- [ ] Select ETH and add USDT , USDC token , make sure token get added to chain
+### Vault settings
+- [ ] Click Vault setting, make sure Vault setting screen open correct
+- [ ] Click Vault Detail , make sure Vault detail show up correctly
+- [ ] Click Backup , provide a password, make sure we can backup vault
+- [ ] Click Backup , Skip password, make sure the backup file is created 
+- [ ] Click Rename , make sure vault name can be renamed
+- [ ] Click Reshare , make sure you can grow 2/2 vault into a 2/3 vault
+- [ ] Click delete, make sure you can delete vault
 - [ ] Import Vault
-> - [ ] Import an already existing vault, make sure the vault can be imported   
+- [ ] Import an already existing vault, make sure the vault can be imported   
 ***
 
 ## Sending
-- UTXO chain (LTC/DOGE)
-> - [ ] Send out some LTC/DOGE , make sure fee is correct , and transaction get send and broadcast
-- EVM (ETH)
-> - [ ] Send out some ETH , make sure fee is correct , and transaction signed and broadcasted
-> - [ ] Send out some USDC, make sure fee is correct , and transaction signed and broadcasted
-- Cosmos(THORChain)
+### UTXO chain (LTC/DOGE)
+- [ ] Send out some LTC/DOGE , make sure fee is correct , and transaction get send and broadcast
+### EVM (ETH)
+-[ ] Send out some ETH , make sure fee is correct , and transaction signed and broadcasted
+- [ ] Send out some USDC, make sure fee is correct , and transaction signed and broadcasted
+### Cosmos(THORChain)
+ - [ ] Send out some RUNE , make sure fee is correct , and transaction signed and broadcasted
 ***
-> - [ ] Send out some RUNE , make sure fee is correct , and transaction signed and broadcasted
 ## Swap
-> - [ ] Swap some RUNE to DOGE/LTC , make sure fee is correct , transaction signed and broadcasted
-> - [ ] Swap some token to RUNE , make sure fee is correct, transaction is signed and broadcasted
-> - [ ] Swap some ERC20 to RUNE , make sure quote is correct, transaction is signed and broadcasted
-> - [ ] Swap between ERC20(USDC <-> USDT), make sure quote is correct , and transaction signed and broadcasted
+- [ ] Swap some RUNE to DOGE/LTC , make sure fee is correct , transaction signed and broadcasted
+- [ ] Swap some token to RUNE , make sure fee is correct, transaction is signed and broadcasted
+- [ ] Swap some ERC20 to RUNE , make sure quote is correct, transaction is signed and broadcasted
+- [ ] Swap between ERC20(USDC <-> USDT), make sure quote is correct , and transaction signed and broadcasted
 ***
 ## Cross device interaction
 - [ ] Make sure you can create a vault with both IOS device and Android device
