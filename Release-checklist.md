@@ -7,7 +7,7 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Add one UTXO chain , make sure address show up correctly
 - [ ] Add one EVM chain , make sure chain added and address show up correctly
 - [ ] Add one Cosmos chain, make sure chain added and address show up correctly
-- [ ] Select ETH and add USDT , USDC token , make sure token get added to chain
+- [ ] Select ETH and add USDT , USDC token , make sure token get added to chain view
 ### Vault settings
 - [ ] Click Vault setting, make sure Vault setting screen open correct
 - [ ] Click Vault Detail , make sure Vault detail show up correctly
@@ -15,9 +15,10 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Click Backup , Skip password, make sure the backup file is created 
 - [ ] Click Rename , make sure vault name can be renamed
 - [ ] Click Reshare , make sure you can grow 2/2 vault into a 2/3 vault
+- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2
 - [ ] Click delete, make sure you can delete vault
 - [ ] Import Vault
-- [ ] Import an already existing vault, make sure the vault can be imported   
+- [ ] Import an already existing vault, make sure the vault can't be imported   
 ***
 
 ## Sending
