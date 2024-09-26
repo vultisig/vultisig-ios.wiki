@@ -51,16 +51,16 @@ _//_
 - [ ] Send some LTC/DOGE, make sure fee is correct, and transaction signed and broadcasted
 - [ ] Send a max tx for LTC/DOGE, make sure fee is correct, and transaction signed and broadcasted
 ### EVM (ETH)
--[ ] Send some ETH, make sure fee is correct, and transaction signed and broadcasted
--[ ] Send a max tx for ETH, make sure fee is correct, and transaction signed and broadcasted
--[ ] Send some USDC, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send some ETH, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send a max tx for ETH, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send some USDC, make sure fee is correct, and transaction signed and broadcasted
 ### Cosmos(THORChain)
--[ ] Send some RUNE, make sure fee is correct, and transaction signed and broadcasted
--[ ] Send a max tx for RUNE, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send some RUNE, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send a max tx for RUNE, make sure fee is correct, and transaction signed and broadcasted
 ### SOL (Solana)
--[ ] Send some SOL, make sure fee is correct, and transaction signed and broadcasted
--[ ] Send a max tx for SOL, make sure fee is correct, and transaction signed and broadcasted
--[ ] Send some SPL tokens, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send some SOL, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send a max tx for SOL, make sure fee is correct, and transaction signed and broadcasted
+- [ ] Send some SPL tokens, make sure fee is correct, and transaction signed and broadcasted
 ***
 
 ## Swap
