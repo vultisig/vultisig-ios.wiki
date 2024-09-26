@@ -18,15 +18,15 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Click Vault Detail , make sure Vault detail show up correctly (one server included)
 - [ ] Click Rename , make sure vault name can be renamed
 - [ ] Click Backup , Skip password, make sure the backup file is created
-
+- [ ] Click delete, make sure you can delete vault
+- [ ] Import the Vault backup created before.
+- [ ] Import an already existing vault, make sure the vault can't be imported 
+### Reshare
 _// Exclude until reshare flow updated_
 _- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault_
 _- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2_
 _//_
 
-- [ ] Click delete, make sure you can delete vault
-- [ ] Import the Vault backup created before.
-- [ ] Import an already existing vault, make sure the vault can't be imported 
 ## Create secure vault
 - [ ] Create a 2-2 secure vault
 - [ ] Open vault selection screen
@@ -37,11 +37,12 @@ _//_
 - [ ] Click Vault Detail, make sure Vault detail show up correctly
 - [ ] Click Backup, provide a password, make sure we can backup vault
 - [ ] Click Rename, make sure vault name can be renamed
-- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault
-- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2
 - [ ] Click delete, make sure you can delete vault
 - [ ] Import the password protected Vault backup created before.
-
+### Reshare
+- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault
+- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2
+- [ ] Click Reshare, make sure you can grow 2/2 vault into a active vault
 ***
 # Sending
 ## Fast Vault
