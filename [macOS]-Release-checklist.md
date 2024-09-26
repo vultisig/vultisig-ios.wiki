@@ -1,4 +1,7 @@
 Please run through this checklist every time when we are releasing new build.
+
+***
+
 //Skip when done on iOS check
 # Vault management
 ## Create fast vault
@@ -16,10 +19,12 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Click Vault Detail , make sure Vault detail show up correctly (one server included)
 - [ ] Click Rename , make sure vault name can be renamed
 - [ ] Click Backup , Skip password, make sure the backup file is created
-// Exclude until reshare flow updated
-- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault
-- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2
-//
+
+_// Exclude until reshare flow updated_
+_- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault_
+_- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2_
+_//_
+
 - [ ] Click delete, make sure you can delete vault
 - [ ] Import the Vault backup created before.
 - [ ] Import an already existing vault, make sure the vault can't be imported 
