@@ -35,7 +35,6 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Click Vault setting, make sure Vault setting screen open correct
 - [ ] Click Vault Detail, make sure Vault detail show up correctly
 - [ ] Click Backup, provide a password, make sure we can backup vault
-- [ ] Click Rename, make sure vault name can be renamed
 - [ ] Click delete, make sure you can delete vault
 - [ ] Import the password protected Vault backup created before.
 ### Reshare
