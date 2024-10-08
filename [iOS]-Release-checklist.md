@@ -22,8 +22,8 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Import an already existing vault, make sure the vault can't be imported 
 
 ### Reshare
-- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault
-- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2
+- [ ] Click Reshare, make sure you can grow 2/2 vault (fast vault) into a 2/3 vault (active vault)
+- [ ] Click Reshare, make sure you can shrink 2/3 (active vault) vault into 2/2 (fast vault)
 
 
 ## Create secure vault
